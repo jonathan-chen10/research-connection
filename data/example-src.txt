@@ -1,0 +1,8 @@
+ashish-vaswani
+noam-shazeer
+niki-parmar
+jakob-uszkoreit
+llion-jones
+aidan-n-gomez
+lukasz-kaiser
+illia-polosukhin

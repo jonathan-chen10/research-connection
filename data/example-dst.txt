@@ -1,0 +1,17 @@
+david-silver-001
+julian-schrittwieser
+karen-simonyan
+ioannis-antonoglou
+aja-huang
+arthur-guez
+thomas-hubert
+lucas-baker
+matthew-lai
+adrian-bolton
+yutian-chen-001
+timothy-p-lillicrap
+fan-hui
+laurent-sifre
+george-van-den-driessche-002
+thore-graepel
+demis-hassabis
